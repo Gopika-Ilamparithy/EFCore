@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DAL/DAL.csproj" />
+  <Project Path="EFCore_CodeFirstApproach/WebApp.csproj" />
+</Solution>
