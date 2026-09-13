@@ -1,0 +1,4 @@
+<Solution>
+  <Project Path="DAL/DAL.csproj" Id="44efea20-0d95-464b-a293-e8a049719cb0" />
+  <Project Path="EFCore_ImageProcessing/EFCore_ImageProcessing.csproj" />
+</Solution>
